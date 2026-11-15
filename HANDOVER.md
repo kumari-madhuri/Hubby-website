@@ -1,41 +1,38 @@
-# Website stewardship — 27 October 2026
+# Website stewardship — 15 November 2026
 
-## Repository and live site
+## Repository and deployment
 
-- Repository: `/Users/kaushlendrakumar/Desktop/rThreads/Website`.
-- Remote: `https://github.com/kumari-madhuri/Hubby-website.git`, branch `main`.
-- Public site: `https://k-kumar.netlify.app/`.
-- Editable/published files: `dist/` — five HTML pages, `app.js`, `style.css`, and media. This is a buildless static site; no package installation or build is needed.
-- `oldCodes/`, `WebsiteBackups/`, and `media_archive/` are reference material, outside the publish directory.
-- Recovered archived chat: **website steward**, ID `019dcfd3-551c-7d02-9c40-63b1750fded0`. Read access worked. No earlier dedicated handover/deployment file was found.
+- Repository: `/Users/kaushlendrakumar/Desktop/rThreads/Website`; edit `dist/`.
+- Public site: `https://k-kumar.netlify.app/`; GitHub remote `https://github.com/kumari-madhuri/Hubby-website.git`, branch `main`.
+- Deployment: review and commit from **Website**, then push `main` to the existing GitHub–Netlify integration. Do not point GitHub Desktop at `Website/dist`. Netlify dashboard settings have not been inspected.
+- **This November pass is local only: no commit, push or deployment.** The user explicitly requested no deployment without established authorization. Modified voice-protocol copies predate this pass; leave them alone.
+- Before this pass the live `app.js` matched local HEAD `e4cad1f` exactly. The October handover describes older state; Git history preserves it.
+- Previous archived chat: **website steward**, `019dcfd3-551c-7d02-9c40-63b1750fded0`.
 
-## Deployment and authorization
+## Source and preview
 
-The recovered workflow is GitHub → Netlify: review changes, commit from the repository root **Website**, and push `main`. GitHub Desktop was previously misconfigured to use `Website/dist`; use the root instead. The Netlify dashboard's build settings were not inspected. The live `app.js` exactly matched local HEAD `2b5727d41da9b8538cf16245c60f784f02f9ed33` before this pass; HTML differed only through Netlify's injected comment and pretty-URL rewriting. A fresh remote lookup confirmed the same GitHub main/HEAD on 27 October.
+This remains plain HTML/CSS/JavaScript with no new dependencies. Publication data and rendering functions live in `dist/app.js`.
 
-No explicit permission to publish this pass was found in the recovered chat or current request. **Nothing was committed, pushed, or deployed.** Review this local preview and obtain publication authorization before pushing. Do not migrate hosting or create a Sites project. Verify the Netlify integration/publish directory before deployment if its settings are uncertain.
+After changing publication data, run `node scripts/render-publications.cjs`. This refreshes the complete year-grouped HTML list and all scholarly JSON-LD in `dist/work.html`. Run with `--check` to detect a stale generated list. Both static and interactive rendering use the same source and functions.
 
-Preview command, from any directory:
+Preview command:
 `python3 -m http.server 8765 --bind 127.0.0.1 --directory /Users/kaushlendrakumar/Desktop/rThreads/Website/dist`
 
-Preview: `http://127.0.0.1:8765/index.html#current-results`; research: `http://127.0.0.1:8765/work.html`.
+Current preview: `http://127.0.0.1:8765/index.html#research-teaching`; publications: `http://127.0.0.1:8765/work.html#selected-works`.
 
-## Completed in this pass
+## November changes
 
-- Read canonical `../Voice_Protocol.md` v3.0.1, the relevant before/after evidence, and the current proceedings source. Preserved the design, personal writing, and author-requested research hero `HiggsMechanics.png`.
-- Added **Helstrom geometry with time-dependent spectral calibration**, `arXiv:2610.33848`, first submitted 24 October 2026. Status: **public preprint, prepared for the XLIII WGMP proceedings**; no acceptance or journal publication was verified. Source: `https://arxiv.org/abs/2610.33848`.
-- Updated the homepage feature, research highlight, publication list, state-geometry references, social metadata and structured data. Existing current papers retain their verified statuses; the SO(1,3) paper remains PLB 880 (2026) 140865.
-- Used the author's **actual proceedings Figure 1**, exported from `../QInfo_Geometry/isotropic-helstrom/proceeding/fig1.pdf` with Poppler's `-cropbox`. Web files: `dist/media/helstrom-scalar-bloch.png` and an unchanged copy of the PDF. Clicking the homepage image opens the PDF. The author explicitly rejected the older website-only schematic; do not restore it or substitute generated artwork for this figure.
-- Replaced abstract programme language with specific research questions and explanations. Removed unpublished draft titles, technical results and internal planning from public data. Preserved the four research directions. Superseded QInfo website images were moved intact to `../00_COORDINATION/website-private-assets/2026-10-27/`, outside this repository and deployment.
-- Repaired WGMP event/abstract links to `/wgmp43/`, the IISER faculty link, the missing QTS arXiv link `2310.00391`, and the 2018 finite-distance paper's title against Crossref publisher metadata.
-- Updated footer dates/cache versions to 27 October 2026 / `20261027a`.
-- Preserved the existing CV content, added the new public preprint to `../rProfile/CV/bibliography/inReviewArticles.bib`, and changed the non-RRI public summary to five preprints in `main.tex`. `sh ../rProfile/CV/build.sh` rebuilt the public three-page CV and synchronized `dist/media/CV.pdf`. The PDFs match by SHA-256; all three rendered pages were inspected.
+- Added three compact homepage video cards using the author's verified YouTube thumbnails, stored locally. No embedded players or new scripts. Research videos are linked from Research; the oscillator demonstration is linked from Academics/Teaching.
+- Grouped all 19 scholarly works into eight reverse-chronological years, including proceedings. Search and topic filters preserve year groups; all publications are readable without JavaScript. Filter buttons expose their selected state.
+- Audited 13 journal/proceedings records against Crossref publisher metadata and the thesis against DataCite. Corrected the 2015 oscillator and 2018 doubled-Moyal titles, Harold C. Steinacker's name, and CQG citation formatting. Preserved existing DOI/arXiv/notebook links.
+- `arXiv:2610.33848` is now **submitted for the XLIII WGMP proceedings**, as directly confirmed by the author. No acceptance or publication is claimed. The CV's corresponding wording was synchronized; its three-page build and page renders passed.
+- Research introduction now identifies the two broad programmes while retaining the four-direction map. Personal prose, the design and the approved proceedings Figure 1 remain unchanged. Footers/cache versions: 15 November 2026 / `20261115a`.
 
-## Checks and remaining work
+## Status decisions and next work
 
-- JavaScript syntax, JSON-LD, unique publication IDs, research references, five-page HTML/local asset/anchor/case checks, and diff whitespace passed. Nineteen publication records are present.
-- Browser checks passed at desktop and 390px mobile widths: all four expanded research panels, publication search, proceedings filter, clearing filters, and page overflow. The real Figure 1 renders without cropping.
-- External audit: 93 unique links; 83 initially returned success. Three definitive 404s were repaired and their replacements verified. AIP/World Scientific, IMDb, LinkedIn and ResearchGate restrict automated access; retain valid DOI/profile links. The old Navodaya Ranchi school URL timed out and remains unverified. Do not interpret these restrictions as missing publications.
-- Remaining: author review, publication authorization, and deployment verification after an authorized push. There is no new acceptance/status to announce for the other preprints.
-- Existing untracked `AGENTS.md`, `CLAUDE.md`, and voice-protocol copies were left alone. Do not blindly stage all repository files.
-- Temporary baselines/check reports are in `/private/tmp/website-steward-2026-10-27/`; they are not deployable content. The original pre-pass CV is retained there. Avoid replacing concurrent author edits from those backups.
+- The author confirmed that the first Helstrom paper is accepted in J. Phys. A, then explicitly asked to **defer the website/CV status update until the DOI is available**. Its existing preprint entry was deliberately retained. Update that same record, without duplicating it, when the author supplies the DOI.
+- The author explicitly confirmed **neither black-hole paper is accepted**. Both remain preprints. Do not rely on the conflicting older coordinator shorthand describing one as published.
+- Keep unpublished research and editorial correspondence private. Use the canonical `../Voice_Protocol.md` (v4 read this pass) before prose edits.
+- Syntax, static/interactive catalogue parity, all year groups, search/filter cases, structured data and local links/case/anchors passed. Browser automation failed to attach, and the Chrome fallback stalled; the user asked to finish without more retries. **Desktop/mobile visual QA remains unverified for this pass.** The local server returned HTTP 200.
+- Temporary baselines, authoritative metadata and check logs: `/private/tmp/website-steward-2026-11-15/`. No report or private manuscript was added to `dist/`.
+- Final external-link audit: 96 unique destinations; 89 returned success. Six publisher/profile/IMDb links restrict automated access (403/999); the old Navodaya Ranchi school link timed out. No definitive 404 was found. All three YouTube links and their author-channel metadata were verified.

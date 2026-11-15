@@ -312,11 +312,12 @@ const PUBLICATION_FILTERS = [
 const PUBLICATIONS = [
   {
     id: "helstrom-time-dependent-calibration",
+    date: "2026-10-24",
     title: "Helstrom geometry with time-dependent spectral calibration",
     year: "2026",
     authors: "Kaushlendra Kumar",
-    venue: "arXiv:2610.33848 [quant-ph; math-ph] · Prepared for the XLIII Workshop on Geometric Methods in Physics proceedings",
-    status: "preprint",
+    venue: "arXiv:2610.33848 [quant-ph; math-ph] · Submitted for the XLIII Workshop on Geometric Methods in Physics proceedings (Białystok, 2026)",
+    status: "submitted proceedings",
     tags: ["Quantum Information", "Spectral Distance", "Helstrom Geometry", "Proceedings"],
     featured: true,
     shortSignificance: "Separates changes in qubit distinguishability from changes in the spectral calibration. Scalar-reference distances recover the scale needed to interpret a growing spectral distance.",
@@ -326,6 +327,7 @@ const PUBLICATIONS = [
   },
   {
     id: "laughlin-snapshot-geometry",
+    date: "2026-08-23",
     title: "Laughlin quasihole geometry from a single snapshot ensemble",
     year: "2026",
     authors: "Kaushlendra Kumar",
@@ -341,6 +343,7 @@ const PUBLICATIONS = [
   },
   {
     id: "so13-characteristic-lightcone-sources",
+    date: "2026-09",
     title: "Characteristic lightcone sources in SO(1,3) Yang–Mills theory",
     year: "2026",
     authors: "Kaushlendra Kumar",
@@ -356,6 +359,7 @@ const PUBLICATIONS = [
   },
   {
     id: "calibrated-helstrom-bloch",
+    date: "2026-06-11",
     title: "Calibrated Helstrom geometry on the Bloch ball via Connes spectral distance",
     year: "2026",
     authors: "Kaushlendra Kumar",
@@ -370,6 +374,7 @@ const PUBLICATIONS = [
   },
   {
     id: "geometric-ab-black-hole",
+    date: "2026-05-27",
     title: "Geometric Aharonov-Bohm phase effect around a black hole",
     year: "2026",
     authors: "Kaushlendra Kumar and Shahn Majid",
@@ -385,6 +390,7 @@ const PUBLICATIONS = [
   },
   {
     id: "black-hole-geodesic-flows",
+    date: "2026-03-03",
     title: "Geodesic flows on a black-hole background",
     year: "2026",
     authors: "Kaushlendra Kumar and Shahn Majid",
@@ -400,6 +406,7 @@ const PUBLICATIONS = [
   },
   {
     id: "adS-exact-gauge-fields",
+    date: "2024-07-01",
     title: "Exact gauge fields from anti-de Sitter space",
     year: "2024",
     authors: "Savan Hirpara, Kaushlendra Kumar, Olaf Lechtenfeld and Gabriel Picanço Costa",
@@ -415,10 +422,11 @@ const PUBLICATIONS = [
   },
   {
     id: "ikkt-effective-einstein",
+    date: "2024-09-19",
     title: "Modified Einstein equations from the 1-loop effective action of the IKKT model",
     year: "2024",
-    authors: "Kaushlendra Kumar and Harold Steinacker",
-    venue: "Classical and Quantum Gravity 41 (2024) 18, 185007",
+    authors: "Kaushlendra Kumar and Harold C. Steinacker",
+    venue: "Classical and Quantum Gravity 41 (2024) 185007",
     status: "published",
     tags: ["Matrix Models", "Emergent Gravity", "Quantum Geometry"],
     featured: true,
@@ -430,6 +438,7 @@ const PUBLICATIONS = [
   },
   {
     id: "minkowski-coset-yang-mills",
+    date: "2022-12",
     title: "Yang–Mills solutions on Minkowski space via non-compact coset spaces",
     year: "2022",
     authors: "Kaushlendra Kumar, Olaf Lechtenfeld, Gabriel Picanço Costa and Jona Röhrig",
@@ -445,6 +454,7 @@ const PUBLICATIONS = [
   },
   {
     id: "dS4-thesis",
+    date: "2022",
     title: "Solutions of Yang–Mills theory in four-dimensional de Sitter space",
     year: "2022",
     authors: "Kaushlendra Kumar",
@@ -460,6 +470,7 @@ const PUBLICATIONS = [
   },
   {
     id: "rational-em-charges",
+    date: "2022-03",
     title: "Conserved charges for rational electromagnetic knots",
     year: "2022",
     authors: "Lukas Hantzko, Kaushlendra Kumar and Gabriel Picanço Costa",
@@ -475,6 +486,7 @@ const PUBLICATIONS = [
   },
   {
     id: "charged-particle-knots",
+    date: "2022-08-05",
     title: "Trajectories of charged particles in knotted electromagnetic fields",
     year: "2022",
     authors: "Kaushlendra Kumar, Olaf Lechtenfeld and Gabriel Picanço Costa",
@@ -490,6 +502,7 @@ const PUBLICATIONS = [
   },
   {
     id: "cosmic-yang-mills-instability",
+    date: "2021-12",
     title: "Instability of cosmic Yang–Mills fields",
     year: "2021",
     authors: "Kaushlendra Kumar, Olaf Lechtenfeld and Gabriel Picanço Costa",
@@ -504,6 +517,7 @@ const PUBLICATIONS = [
   },
   {
     id: "rational-em-fields",
+    date: "2020-08",
     title: "On rational electromagnetic fields",
     year: "2020",
     authors: "Kaushlendra Kumar and Olaf Lechtenfeld",
@@ -518,7 +532,8 @@ const PUBLICATIONS = [
   },
   {
     id: "doubled-moyal-spectral-distance",
-    title: "Spectral distances on doubled Moyal plane using Dirac eigen-spinors",
+    date: "2018-04-30",
+    title: "Spectral distances on the doubled Moyal plane using Dirac eigenspinors",
     year: "2018",
     authors: "Kaushlendra Kumar and Biswajit Chakraborty",
     venue: "Physical Review D 97 (2018) 086019",
@@ -533,6 +548,7 @@ const PUBLICATIONS = [
   },
   {
     id: "finite-spectral-distance",
+    date: "2018-12",
     title: "Revisiting Connes’ finite spectral distance on noncommutative spaces: Moyal plane and fuzzy sphere",
     year: "2018",
     authors: "Yendrembam Chaoba Devi, Kaushlendra Kumar, Biswajit Chakraborty and Frederik G. Scholtz",
@@ -547,7 +563,8 @@ const PUBLICATIONS = [
   },
   {
     id: "schwinger-su2-bop-transformations",
-    title: "On the role of Schwinger’s SU(2) generators for simple harmonic oscillator systems in two dimensions",
+    date: "2015-06",
+    title: "On the role of Schwinger’s SU(2) generators for simple harmonic oscillator in 2D Moyal plane",
     year: "2015",
     authors: "Kaushlendra Kumar, Shivraj Prajapat and Biswajit Chakraborty",
     venue: "European Physical Journal Plus 130 (2015) 120",
@@ -561,6 +578,7 @@ const PUBLICATIONS = [
   },
   {
     id: "adS-yang-mills-proceedings",
+    date: "2023-12-01",
     title: "On Yang–Mills fields from anti-de Sitter spaces",
     year: "2023",
     authors: "Kaushlendra Kumar",
@@ -575,6 +593,7 @@ const PUBLICATIONS = [
   },
   {
     id: "so13-coset-proceedings",
+    date: "2023-11-24",
     title: "SO(1,3) Yang–Mills solutions on Minkowski space via cosets",
     year: "2023",
     authors: "Kaushlendra Kumar",
@@ -1100,19 +1119,51 @@ function renderPublicationLinks(links) {
 
 function renderPublicationRow(pub) {
   return `
-    <article class="publication-row" data-publication-tags="${escapeHTML(pub.tags.map(slugify).join(" "))}" data-publication-id="${escapeHTML(pub.id)}">
-      <div class="publication-row-year">${escapeHTML(pub.year)}</div>
+    <article class="publication-row" id="publication-${escapeHTML(pub.id)}" data-publication-tags="${escapeHTML(pub.tags.map(slugify).join(" "))}" data-publication-id="${escapeHTML(pub.id)}">
       <div class="publication-row-main">
         <div class="publication-row-heading">
-          <h3>${escapeHTML(pub.title)}</h3>
+          <h4>${escapeHTML(pub.title)}</h4>
           <div class="link-row publication-row-links">${renderPublicationLinks(pub.links)}</div>
-          <span>${escapeHTML(pub.status)}</span>
+          <span>${escapeHTML(publicationStatusLabel(pub))}</span>
         </div>
         <p class="publication-authors">${escapeHTML(pub.authors)}</p>
         <p class="publication-venue">${escapeHTML(pub.venue)}</p>
       </div>
     </article>
   `;
+}
+
+function publicationStatusLabel(pub) {
+  return {
+    published: "Journal article",
+    proceedings: "Published proceedings",
+    "submitted proceedings": "Submitted proceedings",
+    preprint: "Preprint",
+    thesis: "Thesis",
+  }[pub.status] || pub.status;
+}
+
+function sortPublications(publications) {
+  return publications.slice().sort((a, b) => (
+    Number(b.year) - Number(a.year)
+    || (b.date || b.year).localeCompare(a.date || a.year)
+    || a.title.localeCompare(b.title)
+  ));
+}
+
+function renderPublicationGroups(publications) {
+  const groups = new Map();
+  sortPublications(publications).forEach((pub) => {
+    if (!groups.has(pub.year)) groups.set(pub.year, []);
+    groups.get(pub.year).push(pub);
+  });
+  if (!groups.size) return '<p class="publication-empty">No works match these filters.</p>';
+  return Array.from(groups, ([year, works]) => `
+    <section class="publication-year-group" aria-labelledby="publications-${escapeHTML(year)}">
+      <h3 class="publication-year-title" id="publications-${escapeHTML(year)}">${escapeHTML(year)}</h3>
+      ${works.map(renderPublicationRow).join("")}
+    </section>
+  `).join("");
 }
 
 function findPublication(id) {
@@ -1219,7 +1270,7 @@ function renderPublicationFilters() {
   if (!filterContainer) return;
 
   filterContainer.innerHTML = PUBLICATION_FILTERS.map((filter, index) => `
-    <button type="button" class="publication-filter ${index === 0 ? "active" : ""}" data-publication-filter="${escapeHTML(slugify(filter))}">
+    <button type="button" class="publication-filter ${index === 0 ? "active" : ""}" aria-pressed="${index === 0}" data-publication-filter="${escapeHTML(slugify(filter))}">
       ${escapeHTML(filter)}
     </button>
   `).join("");
@@ -1243,12 +1294,14 @@ function renderPublications() {
       pub.authors,
       pub.venue,
       pub.status,
+      publicationStatusLabel(pub),
       pub.tags.join(" "),
+      Object.values(pub.links).join(" "),
     ].join(" ").toLowerCase();
     return matchesFilter && (!query || haystack.indexOf(query) !== -1);
   });
 
-  results.innerHTML = filtered.map(renderPublicationRow).join("");
+  results.innerHTML = renderPublicationGroups(filtered);
 
   const status = document.querySelector("#publication-count");
   if (status) {
@@ -1261,6 +1314,7 @@ function clearPublicationControls() {
   if (searchInput) searchInput.value = "";
   document.querySelectorAll("[data-publication-filter]").forEach((button) => {
     button.classList.toggle("active", button.getAttribute("data-publication-filter") === "all");
+    button.setAttribute("aria-pressed", String(button.classList.contains("active")));
   });
   renderPublications();
 }
@@ -1402,6 +1456,8 @@ function renderResearchTrajectory() {
 }
 
 function wirePublicationControls() {
+  const tools = document.querySelector("#publication-tools");
+  if (tools) tools.hidden = false;
   renderResearchDirections();
   renderResearchTrajectory();
   renderPublicationFilters();
@@ -1411,6 +1467,7 @@ function wirePublicationControls() {
     button.addEventListener("click", () => {
       document.querySelectorAll("[data-publication-filter]").forEach((item) => {
         item.classList.toggle("active", item === button);
+        item.setAttribute("aria-pressed", String(item === button));
       });
       renderPublications();
     });
@@ -1433,6 +1490,7 @@ function wirePublicationControls() {
       if (targetButton) {
         document.querySelectorAll("[data-publication-filter]").forEach((item) => {
           item.classList.toggle("active", item === targetButton);
+          item.setAttribute("aria-pressed", String(item === targetButton));
         });
         renderPublications();
       }
