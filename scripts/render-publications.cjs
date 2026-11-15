@@ -7,8 +7,8 @@ const root = path.resolve(__dirname, '..');
 const context = { document: { addEventListener() {} } };
 vm.createContext(context);
 vm.runInContext(fs.readFileSync(path.join(root, 'dist/app.js'), 'utf8')
-  + ';this.catalogue = { PUBLICATIONS, sortPublications, renderPublicationGroups };', context);
-const { PUBLICATIONS, sortPublications, renderPublicationGroups } = context.catalogue;
+  + ';this.catalogue = { PUBLICATIONS, TALKS, escapeHTML, sortPublications, renderPublicationGroups };', context);
+const { PUBLICATIONS, TALKS, escapeHTML, sortPublications, renderPublicationGroups } = context.catalogue;
 const publications = sortPublications(PUBLICATIONS);
 const ids = publications.map((p) => p.id);
 if (new Set(ids).size !== ids.length) throw new Error('Duplicate publication IDs');
@@ -34,6 +34,15 @@ html = html.replace(/<!-- publications:start -->[\s\S]*?<!-- publications:end --
 const metadataPattern = /<script(?: id="publication-metadata")? type="application\/ld\+json">[\s\S]*?<\/script>/;
 if (!metadataPattern.test(html)) throw new Error('Publication metadata block missing');
 html = html.replace(metadataPattern, metadata);
+const videoPattern = /<!-- recorded-videos:start -->[\s\S]*?<!-- recorded-videos:end -->/;
+if (!videoPattern.test(html)) throw new Error('Recorded-video markers missing');
+const videos = TALKS.filter((talk) => talk.links.video).map((talk) => `
+                <a class="recorded-talk-video" href="${escapeHTML(talk.links.video)}" target="_blank" rel="noopener noreferrer">
+                  <span class="recorded-talk-meta">${escapeHTML(talk.date)} · ${escapeHTML(talk.venue)}</span>
+                  <h4>${escapeHTML(talk.title)}</h4>
+                  <strong>Watch recording <span aria-hidden="true">↗</span></strong>
+                </a>`).join('\n');
+html = html.replace(videoPattern, `<!-- recorded-videos:start -->\n${videos}\n                <!-- recorded-videos:end -->`);
 html = html.replace(/[\t ]+$/gm, '');
 if (process.argv.includes('--check')) {
   if (html !== fs.readFileSync(target, 'utf8')) {

@@ -3466,8 +3466,8 @@ body:not(.home-page) {
 }
 .teaching-video-resource { margin-bottom: 1.3rem; }
 .teaching-video-resource span { display: block; margin-top: 0.35rem; }
-.publication-list { gap: 1.6rem; }
-.publication-year-group { display: grid; gap: 0.5rem; }
+.publication-list { gap: 1rem; }
+.publication-year-group { display: grid; gap: 0.45rem; padding: 0; }
 .publication-year-title {
   border-bottom: 1px solid var(--atlas-line);
   color: var(--atlas-ink);
@@ -3481,4 +3481,47 @@ body:not(.home-page) {
 @media (max-width: 760px) {
   .academic-video-grid { grid-template-columns: minmax(0, 1fr); }
   .academic-video-section { padding: 2rem 0; }
+}
+
+/* Compact research video library; keep the homepage cards unchanged. */
+.research-video-section {
+  background: linear-gradient(135deg, #e4e8df, #eaede4);
+  border-bottom: 1px solid var(--atlas-line);
+  padding: 1.6rem 0;
+}
+.research-video-heading { margin-bottom: 1rem; }
+.research-video-heading h2 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+.research-video-heading p { color: var(--atlas-muted); margin: 0; }
+.research-video-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8rem; }
+.research-video-column { min-width: 0; }
+.research-video-column > h3 { font-size: 1rem; margin-bottom: 0.65rem; }
+.research-explainer {
+  align-items: center;
+  background: var(--surface-paper-strong);
+  border: 1px solid var(--atlas-line);
+  border-radius: 6px;
+  color: var(--atlas-ink);
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: 144px minmax(0, 1fr);
+  margin-top: 0.6rem;
+  overflow: hidden;
+  padding: 0.5rem;
+}
+.research-explainer img { aspect-ratio: 16 / 9; display: block; height: auto; object-fit: cover; width: 100%; }
+.research-explainer h4, .recorded-talk-video h4 { color: var(--atlas-ink); font-size: 0.95rem; letter-spacing: 0; line-height: 1.35; margin: 0 0 0.25rem; text-transform: none; }
+.research-explainer span, .recorded-talk-meta { color: var(--atlas-muted); font-size: 0.78rem; line-height: 1.45; }
+.research-explainer strong, .recorded-talk-video strong { color: var(--gold-dark); display: block; font-size: 0.76rem; margin-top: 0.4rem; }
+.recorded-talk-video { border-bottom: 1px solid var(--atlas-line); display: block; padding: 0.55rem 0; }
+.recorded-talk-video:first-child { padding-top: 0; }
+.recorded-talk-meta { display: block; margin-bottom: 0.25rem; }
+.research-explainer:hover, .recorded-talk-video:hover { border-color: var(--gold-dark); }
+.research-explainer:focus-visible, .recorded-talk-video:focus-visible { outline: 3px solid var(--gold-dark); outline-offset: 3px; }
+.research-page .research-map-section, .research-page .compact-publications-section { padding: 1.75rem 0; }
+.research-page .research-map-section .section-title, .research-page .compact-publications-section .section-title { margin-bottom: 0.8rem; padding: 0.35rem 0; }
+.compact-publications-section .publication-tools { margin-bottom: 0.8rem; padding: 0.7rem 0.85rem; }
+.compact-publications-section .publication-controls { margin-bottom: 0; }
+@media (max-width: 760px) {
+  .research-video-layout { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+  .research-explainer { grid-template-columns: 112px minmax(0, 1fr); gap: 0.6rem; }
 }
