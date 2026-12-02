@@ -102,8 +102,6 @@
       const sourceLink = library.querySelector('#library-source-link');
       const closeLibrary = library.querySelector('.library-detail-close');
       const fullPage = library.querySelector('.library-full-page');
-      const transcriptionsOpen = library.querySelector('.library-transcriptions-open');
-      const transcriptions = document.getElementById('notebook-transcriptions');
 
       document.querySelectorAll('.library-book').forEach((button) => {
         button.addEventListener('click', () => {
@@ -117,7 +115,6 @@
           sourceLink.href = button.dataset.librarySource || '';
           sourceLink.textContent = button.dataset.librarySourceLabel || '';
           sourceLink.hidden = !button.dataset.librarySource;
-          transcriptionsOpen.hidden = button.dataset.notebookTranscriptions !== 'true';
           library.showModal();
           closeLibrary.focus();
         });
@@ -136,7 +133,6 @@
         author.textContent = '';
         sourceLink.removeAttribute('href');
         sourceLink.textContent = '';
-        transcriptionsOpen.hidden = true;
       });
 
       fullPage.addEventListener('click', () => {
@@ -149,21 +145,6 @@
         const index = items.findIndex((item) => item.src === detailImage.getAttribute('src'));
         library.close();
         openAt(items, Math.max(0, index));
-      });
-
-      transcriptionsOpen.addEventListener('click', () => {
-        if (!transcriptions) return;
-        library.close();
-        transcriptions.showModal();
-        transcriptions.querySelector('.notebook-transcriptions-close')?.focus();
-      });
-    }
-
-    const transcriptionDialog = document.getElementById('notebook-transcriptions');
-    if (transcriptionDialog) {
-      transcriptionDialog.querySelector('.notebook-transcriptions-close')?.addEventListener('click', () => transcriptionDialog.close());
-      transcriptionDialog.addEventListener('click', (event) => {
-        if (event.target === transcriptionDialog) transcriptionDialog.close();
       });
     }
   }

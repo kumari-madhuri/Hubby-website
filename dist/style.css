@@ -3525,3 +3525,34 @@ body:not(.home-page) {
   .research-video-layout { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
   .research-explainer { grid-template-columns: 112px minmax(0, 1fr); gap: 0.6rem; }
 }
+
+/* Research opening: compact the introduction and let its supplied image fill the frame. */
+.work-hero { height:7vh; }
+.research-program-hero-compact { padding:1.1rem 0 1rem; }
+.research-program-hero-compact .research-hero-grid { gap:1.4rem; grid-template-columns:minmax(0,1.06fr) minmax(390px,.94fr); }
+.research-program-hero-compact .research-hero-copy h1 { max-width:22ch; font-size:clamp(2.15rem,3.15vw,2.55rem); line-height:1.12; }
+.research-program-hero-compact .research-lead { font-size:.88rem; line-height:1.5; }
+.research-program-hero-compact .research-status-row { margin:.8rem 0; }
+.research-program-hero-compact .research-status-row a { padding:.55rem .65rem .55rem 0; }
+.research-program-hero-compact .research-anchor-nav { gap:.45rem; margin-top:.7rem; }
+.research-program-hero-compact .research-anchor-nav a { padding:.38rem .65rem; font-size:.68rem; }
+.research-program-hero-compact .research-hero-visual { height:100%; min-height:0; padding:0; }
+.research-program-hero-compact .research-hero-visual img { height:100%; max-height:none; min-height:0; padding:0; object-fit:cover; object-position:center; }
+.research-mechanism-row { margin-top:1rem; }
+.research-mechanism-row .hero-mechanism { margin-top:0; padding:.65rem .75rem; }
+.research-mechanism-row .hero-mechanism-title { margin-bottom:.4rem; }
+.research-mechanism-row .hero-mechanism-flow { grid-template-columns:repeat(3,minmax(0,1fr)); gap:.55rem; }
+.research-mechanism-row .hero-mechanism-flow article { padding:.5rem .6rem; }
+.research-mechanism-row .hero-mechanism-flow article p { font-size:.7rem; line-height:1.4; }
+@media(max-width:1050px) {
+ .research-program-hero-compact .research-hero-grid { grid-template-columns:minmax(0,1fr) minmax(320px,.88fr); }
+ .research-program-hero-compact .research-hero-visual { min-height:360px; }
+}
+@media(max-width:760px) {
+ .work-hero { height:5vh; }
+ .research-program-hero-compact { padding:.8rem 0; }
+ .research-program-hero-compact .research-hero-grid { grid-template-columns:1fr; }
+ .research-program-hero-compact .research-hero-copy h1 { max-width:22ch; font-size:2rem; }
+ .research-program-hero-compact .research-hero-visual { min-height:300px; }
+ .research-mechanism-row .hero-mechanism-flow { grid-template-columns:1fr; }
+}
