@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="shortcut icon" href="./media/favicons/favicon.ico" type="image/x-icon" />
     <link rel="stylesheet" href="./style.css?v=20261202c" />
-    <link rel="stylesheet" href="./personal-page.css?v=20261202e" />
+    <link rel="stylesheet" href="./personal-page.css?v=20261202f" />
     <title>Personal | Kaushlendra Kumar</title>
   </head>
   <body class="personal-page">
@@ -96,17 +96,20 @@
             </div>
           </div>
           <section class="reader-desk" aria-labelledby="reader-desk-title">
-            <div class="reader-desk-heading"><p class="personal-eyebrow">Reading &amp; writing</p><h3 id="reader-desk-title">A reader’s desk</h3></div>
+            <div class="reader-desk-heading"><div><p class="personal-eyebrow">Pages I have marked</p><h3 id="reader-desk-title">A reader’s desk</h3></div><p>Three pages from books I return to. Select a page to see it larger.</p></div>
             <div class="reader-desk-grid">
-              <article class="reader-desk-card">
-                <div><p class="personal-eyebrow">Reading with a pencil</p><h4><em>Kāmāyanī</em></h4><p>Sometimes reading becomes a conversation with the author.</p></div>
-                <figure><a href="./media/kamayani-annotated-page.jpg" target="_blank" rel="noopener noreferrer"><img src="./media/kamayani-annotated-page.jpg" width="2400" height="1800" loading="lazy" decoding="async" alt="Open pages of Jaishankar Prasad’s Kāmāyanī, marked with handwritten corrections and notes" /></a><figcaption>My notes in the margins of Jaishankar Prasad’s poem. Open the photograph to enlarge.</figcaption></figure>
-              </article>
-              <article class="reader-desk-card reader-desk-writing">
-                <div><p class="personal-eyebrow">My own writing</p><h4>From a notebook</h4></div>
-                <blockquote lang="hi" class="personal-poem-text"><p>इच्छाएँ अनेक लेकर चलना है,<br />कुछ अपनी कुछ परायी हैं शायद।<br />आँखों में अल्हड़पन और मन में चंचलता,<br />बितते वक़्तों की धुँधली-सी परछाई लिए हैं।</p></blockquote>
-                <figure><a href="./media/notebook-spread-full.jpg" target="_blank" rel="noopener noreferrer"><img src="./media/notebook-poem-detail.jpg" width="2000" height="441" loading="lazy" decoding="async" alt="Selected handwritten Hindi poem from a personal notebook" /></a><figcaption><a href="./media/notebook-spread-full.jpg" target="_blank" rel="noopener noreferrer">Open the full two-page spread.</a></figcaption></figure>
-              </article>
+              <figure class="reader-desk-card">
+                <button class="gallery-open" type="button" data-full="./media/mera-parivar-gillu-page.jpg" data-caption="Mahadevi Verma, Mera Parivar — ‘Gillu’" aria-label="Enlarge Mahadevi Verma’s Gillu page"><img src="./media/mera-parivar-gillu-page-thumb.jpg" width="700" height="900" loading="lazy" decoding="async" alt="The illustrated Gillu page from Mahadevi Verma’s Mera Parivar" /><span>View page <span aria-hidden="true">↗</span></span></button>
+                <figcaption><em>Mera Parivar</em><span>Mahadevi Verma · “Gillu”</span></figcaption>
+              </figure>
+              <figure class="reader-desk-card">
+                <button class="gallery-open" type="button" data-full="./media/goethe-page.jpg" data-caption="Goethe, West-östlicher Divan — ‘Suleika Nameh’ and ‘Einladung’" aria-label="Enlarge the Goethe page"><img src="./media/goethe-page-thumb.jpg" width="700" height="900" loading="lazy" decoding="async" alt="A page of Goethe’s West-östlicher Divan, with Suleika Nameh and Einladung" /><span>View page <span aria-hidden="true">↗</span></span></button>
+                <figcaption><em>West-östlicher Divan</em><span>Goethe · “Suleika Nameh”</span></figcaption>
+              </figure>
+              <figure class="reader-desk-card">
+                <button class="gallery-open" type="button" data-full="./media/kamayani-marked-page.jpg" data-caption="Jaishankar Prasad, Kāmāyanī — page 72, with handwritten marks" aria-label="Enlarge the marked Kāmāyanī page"><img src="./media/kamayani-marked-page-thumb.jpg" width="700" height="900" loading="lazy" decoding="async" alt="Page 72 of Kāmāyanī, marked in the margins" /><span>View page <span aria-hidden="true">↗</span></span></button>
+                <figcaption><em>Kāmāyanī</em><span>Jaishankar Prasad · my marginal notes</span></figcaption>
+              </figure>
             </div>
           </section>
         </div>
@@ -158,7 +161,10 @@
           <div class="life-columns">
             <article><h3>Movement &amp; sport</h3><p>I enjoy cricket, badminton, table tennis, and inline skating. They are good reasons to leave the desk and pay attention to something else for a while.</p></article>
             <article><h3>Stories &amp; imagined worlds</h3><p>I return to <em>The Lord of the Rings</em>, <em>Dark</em>, <em>Lost</em>, and <em>The Expanse</em>. I like stories that build a world carefully and let its choices matter.</p></article>
-            <article><h3>Family &amp; everyday life</h3><p>Family matters to me, and I keep most of that life private. I may share an occasional moment here when it feels right.</p></article>
+          </div>
+          <div class="family-feature">
+            <button class="gallery-open family-photo-open" type="button" data-full="./media/family-swiss-walk.jpg" data-caption="A family moment in the Swiss mountains" aria-label="Enlarge family photograph"><img src="./media/family-swiss-walk.jpg" width="4032" height="3024" loading="lazy" decoding="async" alt="A family outing in the Swiss mountains" /><span>View photo <span aria-hidden="true">↗</span></span></button>
+            <div><p class="personal-eyebrow">A day in Switzerland</p><h3>Family &amp; everyday life</h3><p>A mountain day with family. I keep most of our life private, but this is one moment I’m happy to share.</p></div>
           </div>
         </div>
       </section>
@@ -167,9 +173,14 @@
 
     <footer class="site-footer"><div class="section-center site-footer-inner"><p><strong>Dr. Kaushlendra Kumar</strong> &middot; Personal</p></div></footer>
 
+    <dialog class="gallery-lightbox" id="personal-gallery-lightbox" aria-label="Image viewer">
+      <div class="gallery-lightbox-frame"><button type="button" class="gallery-lightbox-close" aria-label="Close image">Close <span aria-hidden="true">×</span></button><figure><img src="" alt="" /><figcaption></figcaption></figure></div>
+    </dialog>
+
     <aside class="small-nav" aria-label="Mobile navigation"><div class="sm-nav-container"><button class="close-btn" aria-label="Close navigation"><i class="fas fa-times"></i></button><ul class="aside-links"><li><a href="index.html" class="aside-link">home</a></li><li><a href="about.html" class="aside-link">academics</a></li><li><a href="work.html" class="aside-link">research</a></li><li><a href="interest.html" class="aside-link current">personal</a></li></ul></div></aside>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.7.1/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.7.1/ScrollTrigger.min.js"></script>
     <script src="./app.js?v=20261115b"></script>
+    <script src="./personal-gallery.js?v=20261202a"></script>
   </body>
 </html>
