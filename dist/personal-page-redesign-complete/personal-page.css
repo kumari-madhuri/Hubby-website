@@ -1,0 +1,133 @@
+/* Personal page editorial redesign. Scoped to .personal-page; leaves other pages unchanged. */
+.personal-page { --personal-paper:#f1efe7; --personal-ink:#26332b; --personal-muted:#687168; --personal-line:rgba(48,64,53,.18); --personal-accent:#a87532; background:var(--personal-paper); color:var(--personal-ink); }
+.personal-page .nav { position:relative; z-index:5; }
+.personal-page .nav-link { color:rgba(38,51,43,.82); }
+.personal-page .nav-link:hover,.personal-page .nav-link.current { color:var(--personal-ink); }
+.personal-intro { padding:clamp(3.5rem,8vw,7rem) 0 4rem; background:linear-gradient(180deg,#e5e9df 0%,var(--personal-paper) 100%); }
+.personal-intro-inner,.personal-section-inner { width:min(1120px,88vw); margin:0 auto; }
+.personal-eyebrow { color:var(--personal-accent); font-size:.72rem; font-weight:600; letter-spacing:.17em; text-transform:uppercase; margin-bottom:1rem; }
+.personal-intro h1 { font-size:clamp(2.8rem,7vw,5.8rem); letter-spacing:-.055em; line-height:1.08; max-width:900px; margin:0; }
+.personal-intro h1 span { color:var(--personal-accent); }
+.personal-deck { max-width:680px; font-family:var(--font-display); font-size:clamp(1.05rem,2vw,1.35rem); line-height:1.75; margin:1.5rem 0 2rem; color:#59645b; }
+.personal-index { display:flex; flex-wrap:wrap; gap:.6rem 1.5rem; padding:1rem 0 2rem; border-top:1px solid var(--personal-line); border-bottom:1px solid var(--personal-line); }
+.personal-index a,.personal-text-link { color:var(--personal-ink); font-size:.82rem; font-weight:600; letter-spacing:.025em; border-bottom:1px solid transparent; padding:.2rem 0; }
+.personal-index a:hover,.personal-text-link:hover { color:var(--personal-accent); border-color:var(--personal-accent); }
+.personal-cover { margin:2.3rem 0 0; position:relative; }
+.personal-cover img { width:100%; height:clamp(240px,43vw,490px); object-fit:cover; object-position:center 48%; filter:saturate(.78); }
+.personal-cover figcaption,.personal-image figcaption,.journey-photo figcaption { color:var(--personal-muted); font-size:.72rem; letter-spacing:.04em; padding-top:.65rem; }
+.personal-section { padding:clamp(4rem,8vw,7rem) 0; }
+.personal-section-soft { background:#e7ebe2; }
+.personal-section-med { padding-bottom:3.5rem; }
+.personal-split { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(280px,.85fr); gap:clamp(2rem,7vw,6rem); align-items:center; }
+.personal-copy h2,.personal-heading-row h2,.life-section-inner h2 { font-size:clamp(2rem,4.5vw,3.4rem); letter-spacing:-.04em; line-height:1.2; margin:0 0 1.2rem; }
+.personal-copy p,.literature-feature-copy p,.journey-aside p,.life-columns p { font-size:.98rem; line-height:1.95; color:#46534a; }
+.personal-copy a:not(.personal-text-link),.literature-feature-copy a { color:#8a5c22; text-decoration:underline; text-decoration-color:rgba(138,92,34,.35); text-underline-offset:3px; }
+.personal-text-link { display:inline-block; margin-top:1.3rem; }
+.personal-image { margin:0; }
+.personal-image img { width:100%; height:100%; max-height:470px; object-fit:cover; border-radius:2px; box-shadow:0 18px 45px rgba(31,44,34,.12); }
+.personal-image-tall img { min-height:340px; }
+.personal-epigraph { max-width:820px; margin:4rem auto 0; text-align:center; }
+.epigraph-label { color:var(--personal-accent); text-transform:uppercase; letter-spacing:.16em; font-size:.68rem; margin-bottom:1rem; }
+.personal-page .epigraph-card { background:rgba(255,255,255,.42); border:1px solid var(--personal-line); border-radius:2px; padding:clamp(1.5rem,4vw,3rem); box-shadow:none; }
+.personal-page .epigraph-original { color:#34443a; font-family:var(--font-display); font-size:clamp(1.2rem,2.4vw,1.65rem); line-height:1.9; margin-bottom:1.3rem; }
+.personal-page .epigraph-translation { color:#687168; font-family:var(--font-display); font-size:.88rem; line-height:1.8; }
+.personal-page .epigraph-source { color:var(--personal-accent); font-size:.72rem; margin-top:1.2rem; }
+.personal-page .epigraph-transliteration { color:var(--personal-muted); font-size:.78rem; margin-top:1rem; }
+.personal-page .epigraph-next { color:var(--personal-ink); border-bottom:1px solid var(--personal-accent); padding:.45rem 0; font-size:.78rem; }
+.personal-page .epigraph-controls { margin-top:.8rem; }
+.personal-heading-row,.reading-shelf-heading,.personal-gallery-intro { display:flex; justify-content:space-between; gap:2rem; align-items:end; margin-bottom:2.4rem; }
+.personal-heading-note,.reading-shelf-heading>p,.personal-gallery-intro>p { max-width:360px; color:var(--personal-muted); font-family:var(--font-display); font-size:.9rem; line-height:1.8; }
+.literature-feature { display:grid; grid-template-columns:minmax(280px,.9fr) minmax(300px,1fr); gap:clamp(2rem,6vw,5rem); align-items:center; }
+.literature-feature .personal-image img { min-height:320px; object-fit:contain; background:#f7f5ed; padding:1rem; }
+.literature-feature-copy h3,.reading-shelf h3,.journey-aside h3,.life-columns h3 { font-family:var(--font-display); font-size:1.55rem; margin:0 0 1rem; }
+.personal-link-list { margin-top:1.5rem; border-top:1px solid var(--personal-line); }
+.personal-link-list a { display:grid; grid-template-columns:70px 1fr 18px; gap:1rem; align-items:center; padding:.9rem 0; border-bottom:1px solid var(--personal-line); text-decoration:none!important; color:var(--personal-ink)!important; font-size:.88rem; }
+.personal-link-list a span { color:var(--personal-accent); font-size:.67rem; text-transform:uppercase; letter-spacing:.12em; }
+.personal-link-list a b { font-weight:400; }
+.reading-shelf { margin-top:5rem; padding-top:2.5rem; border-top:1px solid var(--personal-line); }
+.reading-shelf-heading h3 { font-size:2rem; margin:0; }
+.book-notes-grid { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--personal-line); border-bottom:1px solid var(--personal-line); }
+.book-note { padding:1.5rem 1.5rem 1.6rem 0; min-height:205px; }
+.book-note+.book-note { border-left:1px solid var(--personal-line); padding-left:1.5rem; }
+.book-note-number { color:var(--personal-accent); font-size:.7rem; letter-spacing:.12em; }
+.book-note h4 { font-family:var(--font-display); font-size:1.2rem; margin:1.1rem 0 .7rem; }
+.book-note p { color:#5e695f; font-size:.85rem; line-height:1.8; }
+.book-note-status { display:block; color:var(--personal-accent); font-size:.66rem; letter-spacing:.1em; text-transform:uppercase; margin-top:1rem; }
+.shelf-footnote,.personal-small-note { color:var(--personal-muted)!important; font-size:.75rem!important; line-height:1.7!important; margin-top:1.2rem; }
+.music-split { grid-template-columns:minmax(280px,.85fr) minmax(0,1.05fr); }
+.listening-notes { margin-top:1.7rem; padding-top:1.3rem; border-top:1px solid var(--personal-line); }
+.listening-notes h3 { font-family:var(--font-display); font-size:1.05rem; margin-bottom:.7rem; }
+.listening-notes a { display:flex; justify-content:space-between; gap:1rem; color:var(--personal-ink)!important; text-decoration:none!important; border-bottom:1px solid var(--personal-line); padding:.65rem 0; font-size:.82rem; }
+.listening-notes a span { color:var(--personal-accent); }
+.journey-feature-grid { display:grid; grid-template-columns:1.35fr .65fr; gap:clamp(2rem,5vw,4rem); align-items:center; }
+.journey-photo { margin:0; }
+.journey-photo img { width:100%; height:clamp(270px,38vw,430px); object-fit:cover; border-radius:2px; }
+.journey-aside { padding:1rem 0; }
+.journey-aside-mark { color:var(--personal-accent); font-size:2rem; margin-bottom:1.2rem; }
+.journey-aside h3 { font-size:1.6rem; }
+.personal-gallery-intro { margin:4rem 0 1.3rem; align-items:end; }
+.personal-gallery-intro h3 { font-family:var(--font-display); font-size:1.7rem; margin:0; }
+.personal-gallery-placeholder { min-height:150px; border:1px dashed rgba(48,64,53,.28); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:var(--personal-muted); padding:2rem; }
+.gallery-placeholder-icon { color:var(--personal-accent); font-size:1.4rem; margin-bottom:.6rem; }
+.personal-gallery-placeholder p { font-family:var(--font-display); font-size:1rem; color:var(--personal-ink); }
+.personal-gallery-placeholder span:last-child { font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; margin-top:.5rem; }
+.life-section-inner>h2 { margin-bottom:2rem; }
+.life-columns { display:grid; grid-template-columns:repeat(3,1fr); gap:2rem; border-top:1px solid var(--personal-line); padding-top:2rem; }
+.life-columns h3 { font-size:1.15rem; }
+.life-columns p { font-size:.87rem; }
+.personal-closing { padding:4rem 1rem 4.5rem; text-align:center; background:#dfe5db; }
+.personal-closing p { font-family:var(--font-display); font-size:clamp(1.1rem,2.4vw,1.7rem); color:#46534a; }
+.personal-closing span { display:block; margin-top:.8rem; color:var(--personal-muted); font-size:.68rem; letter-spacing:.12em; text-transform:uppercase; }
+.personal-page .site-footer { background:#26352c; }
+.personal-page .site-footer p { color:rgba(255,255,255,.72); }
+@media(max-width:760px) {
+ .personal-intro { padding-top:2.5rem; }
+ .personal-split,.literature-feature,.journey-feature-grid { grid-template-columns:1fr; }
+ .music-split .personal-image { order:2; }
+ .personal-heading-row,.reading-shelf-heading,.personal-gallery-intro { display:block; }
+ .personal-heading-note,.reading-shelf-heading>p,.personal-gallery-intro>p { margin-top:1rem; }
+ .book-notes-grid,.life-columns { grid-template-columns:1fr; }
+ .book-note { min-height:0; padding:1.3rem 0; }
+ .book-note+.book-note { border-left:0; border-top:1px solid var(--personal-line); padding-left:0; }
+ .personal-cover img { height:260px; }
+ .personal-image-tall img { min-height:260px; }
+}
+@media(prefers-reduced-motion:reduce) { .personal-page * { scroll-behavior:auto!important; transition:none!important; animation:none!important; } }
+
+
+/* ============================================================
+   Visual art — curated AI-assisted work collection
+   ============================================================ */
+.personal-section-art { background:#e2e8de; }
+.art-intro-grid { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(230px,.75fr); gap:clamp(2rem,6vw,5rem); align-items:center; margin:1rem 0 3rem; }
+.art-intro-copy h3 { font-family:var(--font-display); font-size:1.55rem; margin:0 0 1rem; }
+.art-intro-copy p { color:#46534a; font-size:.94rem; line-height:1.95; }
+.art-curation-note { border-left:2px solid var(--personal-accent); padding:1.1rem 1.4rem; background:rgba(255,255,255,.28); }
+.art-note-mark { color:var(--personal-accent); font-size:1.5rem; }
+.art-curation-note p { color:#59645b; font-size:.83rem; line-height:1.8; margin-top:.6rem; }
+.art-curation-note strong { color:var(--personal-ink); font-family:var(--font-display); font-size:1rem; font-weight:400; }
+.art-collection-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; }
+.art-collection { min-width:0; background:rgba(248,247,240,.62); border:1px solid rgba(48,64,53,.12); }
+.art-abstract { height:190px; position:relative; overflow:hidden; display:flex; align-items:center; justify-content:center; }
+.art-abstract span { position:absolute; display:block; }
+.art-abstract-geometry { background:radial-gradient(circle at 50% 50%,#d5c7a9 0 4%,transparent 4.5%),linear-gradient(135deg,#263c35,#829185 55%,#d0c5a8); }
+.art-abstract-geometry span:nth-child(1) { width:112px;height:112px;border:1px solid rgba(255,244,213,.8);transform:rotate(45deg); }
+.art-abstract-geometry span:nth-child(2) { width:82px;height:82px;border:1px solid rgba(255,244,213,.75);border-radius:50%; }
+.art-abstract-geometry span:nth-child(3) { width:145px;height:1px;background:rgba(255,244,213,.65);transform:rotate(-35deg); }
+.art-abstract-dreams { background:radial-gradient(ellipse at 60% 38%,#e7c99e 0 4%,transparent 33%),linear-gradient(145deg,#4b4c5b,#8d7e83 52%,#d5b89a); }
+.art-abstract-dreams span:nth-child(1) { width:100px;height:135px;border:1px solid rgba(255,239,214,.7);border-radius:50% 50% 4px 4px;transform:rotate(28deg); }
+.art-abstract-dreams span:nth-child(2) { width:170px;height:70px;border-top:1px solid rgba(255,239,214,.65);border-radius:50%;transform:rotate(-20deg); }
+.art-abstract-worlds { background:linear-gradient(160deg,#9ba99a 0 35%,#536c5c 36% 57%,#d3b994 58% 100%); }
+.art-abstract-worlds span:nth-child(1) { width:0;height:0;border-left:100px solid transparent;border-right:100px solid transparent;border-bottom:125px solid rgba(39,62,52,.72);top:18px; }
+.art-abstract-worlds span:nth-child(2) { width:0;height:0;border-left:70px solid transparent;border-right:70px solid transparent;border-bottom:95px solid rgba(225,220,196,.65);top:48px;left:calc(50% - 60px); }
+.art-abstract-worlds span:nth-child(3) { width:140%;height:65px;border-radius:50%;background:rgba(228,211,177,.55);bottom:-45px; }
+.art-abstract-studies { background:linear-gradient(125deg,#c9b7a2,#e2d9c7 45%,#75877c); }
+.art-abstract-studies span:nth-child(1) { width:105px;height:105px;background:rgba(49,68,57,.8);border-radius:50% 10% 50% 10%;transform:rotate(35deg); }
+.art-abstract-studies span:nth-child(2) { width:130px;height:130px;border:1px solid rgba(255,255,255,.8);border-radius:50%;transform:translate(28px,-15px); }
+.art-collection-copy { padding:1.1rem 1rem 1.3rem; }
+.art-collection-copy>span { color:var(--personal-accent); font-size:.62rem; text-transform:uppercase; letter-spacing:.13em; }
+.art-collection-copy h3 { font-family:var(--font-display); font-size:1rem; margin:.65rem 0 .55rem; }
+.art-collection-copy p { color:#657066; font-size:.76rem; line-height:1.75; }
+@media(max-width:900px) { .art-collection-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:760px) { .art-intro-grid { grid-template-columns:1fr; } .art-collection-grid { grid-template-columns:1fr 1fr; } .art-abstract { height:150px; } }
+@media(max-width:430px) { .art-collection-grid { grid-template-columns:1fr; } .art-abstract { height:180px; } }
