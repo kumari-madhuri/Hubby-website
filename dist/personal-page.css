@@ -170,6 +170,53 @@
 }
 @media(max-width:480px) { .personal-library-grid { grid-template-columns:1fr; } }
 
+/* The library uses the supplied pages as its index, with the full page in a dialog. */
+.personal-library-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.15rem; }
+.library-book { padding:.8rem; }
+.library-book-image { height:clamp(210px,22vw,280px); }
+.library-book-image.crop-spread img { object-fit:cover; object-position:center 48%; }
+.library-book-image.crop-shelf img { object-position:center 58%; }
+.library-book-image.crop-page img { object-fit:cover; object-position:center 45%; }
+.library-detail-image.crop-spread { object-fit:contain; padding:.75rem; background:#ded8c9; }
+.library-detail-image.crop-page { object-fit:contain; padding:.75rem; background:#ded8c9; }
+.library-detail-quote[hidden],.library-source-link[hidden] { display:none; }
+
+/* Two collections: a few photographs on the page, with the full curated set on click. */
+.collection-open-button { display:flex; align-items:center; gap:.8rem; margin:1.25rem auto 0; padding:.8rem 1rem; border:1px solid rgba(138,92,34,.38); color:var(--personal-ink); background:rgba(255,255,255,.4); font:inherit; font-size:.78rem; font-weight:600; cursor:pointer; }
+.collection-open-button:hover,.collection-open-button:focus-visible { background:#f6f0e4; outline:2px solid var(--personal-accent); outline-offset:2px; }
+.collection-open-button>span { color:var(--personal-accent); }
+.collection-open-button small { color:var(--personal-muted); font-size:.65rem; font-weight:400; }
+.art-feature-image { display:block; width:100%; padding:0; border:0; background:#e4e3d9; cursor:zoom-in; overflow:hidden; }
+.art-feature-image img { display:block; width:100%; height:clamp(250px,30vw,390px); object-fit:cover; transition:transform .3s ease; }
+.art-feature-image:hover img,.art-feature-image:focus-visible img { transform:scale(1.025); }
+.personal-section-photos { background:#e7ebe2; }
+.personal-photo-highlights { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.1rem; }
+.personal-photo-card { min-width:0; margin:0; padding:.55rem; background:rgba(255,255,255,.58); border:1px solid var(--personal-line); }
+.personal-photo-card .gallery-open { background:#dfe3d9; }
+.personal-photo-card .gallery-open img { display:block; width:100%; height:clamp(220px,25vw,340px); object-fit:cover; }
+.personal-photo-card figcaption { padding:.7rem .3rem .2rem; color:var(--personal-ink); font-family:var(--font-display); font-size:.86rem; }
+.collection-dialog { width:min(96vw,1240px); max-width:none; max-height:92vh; padding:0; border:1px solid rgba(48,64,53,.22); color:var(--personal-ink); background:#f2efe6; box-shadow:0 26px 80px rgba(12,18,14,.42); }
+.collection-dialog::backdrop { background:rgba(12,18,14,.8); backdrop-filter:blur(5px); }
+.collection-dialog-shell { position:relative; max-height:92vh; overflow:auto; padding:clamp(1.2rem,3vw,2.5rem); }
+.collection-dialog-shell>.personal-eyebrow { margin-bottom:.45rem; }
+.collection-dialog-shell h2 { margin:0 0 1.2rem; font-size:clamp(1.8rem,3.5vw,2.8rem); }
+.collection-close { position:sticky; z-index:2; top:0; float:right; display:flex; gap:.5rem; align-items:center; margin:-.3rem -.3rem .6rem 1rem; padding:.5rem .65rem; border:1px solid var(--personal-line); color:var(--personal-ink); background:rgba(242,239,230,.94); cursor:pointer; font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; }
+.collection-close span { font-size:1.2rem; line-height:1; }
+.collection-image-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.8rem; clear:both; }
+.collection-image-grid .gallery-open { background:#dddcd2; }
+.collection-image-grid .gallery-open img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; transition:transform .25s ease; }
+.collection-image-grid .gallery-open:hover img,.collection-image-grid .gallery-open:focus-visible img { transform:scale(1.025); }
+.collection-image-grid .gallery-open>span { min-width:1.4rem; text-align:center; }
+@media(max-width:760px) {
+ .personal-library-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .personal-photo-highlights { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .collection-image-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:480px) {
+ .personal-library-grid,.personal-photo-highlights { grid-template-columns:1fr; }
+ .collection-image-grid { grid-template-columns:1fr; }
+}
+
 
 /* ============================================================
    Visual art — curated AI-assisted work collection

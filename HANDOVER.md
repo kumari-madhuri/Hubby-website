@@ -45,7 +45,7 @@ The excessive publication gap came from the global `section { padding: 4rem 0; }
 
 ## 2 December 2026: new files reviewed
 
-The personal-page work is in `dist/interest.html` with scoped styles in `dist/personal-page.css`. Source photographs remain outside the Website repository in `../Website_media_review/2026-12-02-incoming/`; `IMG_9260.HEIC` contains GPS metadata. Current HEAD and `origin/main` are `2f2ad67`; the six HEICs are not in the current `dist/`. New page crops and the selected family photo are local, uncommitted derivatives. The live Netlify state has not been checked. Do not commit, push or deploy without explicit publication authorization. The browser preview at `http://127.0.0.1:8766/dist/interest.html` uses the website directory server while it is running.
+The personal-page work is in `dist/interest.html` with scoped styles in `dist/personal-page.css`. Source photographs remain outside the Website repository in `../Website_media_review/2026-12-02-incoming/`; `IMG_9260.HEIC` contains GPS metadata. Selected, metadata-stripped derivatives are in `dist/media/`; the source files were not changed. No real family camera photos are included. Current HEAD and `origin/main` were `2f2ad67` when this handover was written. The live Netlify state has not been checked. Do not commit, push or deploy without explicit publication authorization. The browser preview is `http://127.0.0.1:8877/interest.html` while the local server is running.
 
 The November 24 angular-momentum video script (`Videos/V004_Angular_momentum/`) remains an outline, with no hosted recording. It is private production material and has not been added to the site. Recent application packets and the black-hole manuscript revision are likewise not website updates. The J. Phys. A acceptance entry remains deferred per the author's earlier instruction until a DOI is available; black-hole preprints remain preprints.
 
@@ -57,6 +57,14 @@ No publication facts changed in this pass. No new commit, push, or deployment wa
 - Removed the invented YouTube search links from Music. The only YouTube links left on Personal are direct song links already present in the supplied/current page material.
 - Replaced the tall notebook scan with three compact page previews: Mahadevi Verma’s “Gillu” page, Goethe’s “Suleika Nameh” page and the marked page 72 of *Kāmāyanī*. Their crops remove the Mac edge; selecting a preview opens the larger page in an in-page lightbox (`dist/personal-gallery.js`).
 - Removed the previously selected four-line poem at the author's direction. The replacement poem still needs a confirmed transcription before it is typeset in Devanagari; do not restore the first selection.
-- Removed the Swiss group photo and the temporary family note from the Personal page at the author's direction. Do not add a family section or family photographs unless the author asks for them again.
+- Removed the Swiss group photo and the temporary family note from the Personal page at the author's direction. Keep real family camera photos and family-life copy off the page. The author separately requested a gallery of supplied AI-generated artwork; that artwork is labelled as AI-generated.
 - Removed the entire “Life beyond the desk” section and its navigation link at the author's direction. Keep this part of life off the site.
 - The author said additional media may arrive; recheck `personal-gallery-shortlist/` before closing the gallery task. Changes remain local and uncommitted. No push or deployment has been authorized.
+
+### 2 December 2026: restored library and photo galleries
+
+- Expanded the book shelf into six clickable entries using the supplied `Mera Parivar` page, marked *Kāmāyanī* spread, Goethe spread, two handwritten notebook pages, and the photographed shelf. The modal opens the larger page; public reading links remain on the three printed works.
+- Added an eight-image personal photo gallery from solo portraits, outdoor/travel images, and a blackboard portrait. Three are featured on the page; the rest open in the gallery. Real family camera photos are excluded.
+- Added a 13-image AI-art gallery from supplied artwork, including the user’s imagined family scenes. Excluded the private career/astrology/mood collages. Two previously shortlisted works remain featured.
+- Restored longer personal reflections on poetry and music from the earlier page copy. Trimmed laptop edges from the new book spreads and re-encoded new derivatives without EXIF metadata; originals remain unchanged.
+- Local preview: `http://127.0.0.1:8877/interest.html`. These changes are local only. No commit, push, or deployment was made or authorized.

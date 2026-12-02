@@ -15,6 +15,22 @@
       });
     });
 
+    document.querySelectorAll('[data-gallery-open]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const collection = document.getElementById(button.dataset.galleryOpen);
+        if (!collection) return;
+        collection.showModal();
+        collection.querySelector('.collection-close')?.focus();
+      });
+    });
+
+    document.querySelectorAll('.collection-dialog').forEach((collection) => {
+      collection.querySelector('.collection-close')?.addEventListener('click', () => collection.close());
+      collection.addEventListener('click', (event) => {
+        if (event.target === collection) collection.close();
+      });
+    });
+
     close.addEventListener('click', () => dialog.close());
     dialog.addEventListener('click', (event) => {
       if (event.target === dialog) dialog.close();
@@ -44,9 +60,11 @@
       detailImage.className = `library-detail-image crop-${button.dataset.libraryCrop}`;
       title.textContent = button.dataset.libraryTitle;
       quote.textContent = button.dataset.libraryQuote;
+      quote.hidden = !button.dataset.libraryQuote;
       author.textContent = button.dataset.libraryAuthor;
-      sourceLink.href = button.dataset.librarySource;
-      sourceLink.textContent = button.dataset.librarySourceLabel;
+      sourceLink.href = button.dataset.librarySource || '';
+      sourceLink.textContent = button.dataset.librarySourceLabel || '';
+      sourceLink.hidden = !button.dataset.librarySource;
       library.showModal();
       closeLibrary.focus();
     });
@@ -61,6 +79,7 @@
     detailImage.className = 'library-detail-image';
     title.textContent = '';
     quote.textContent = '';
+    quote.hidden = false;
     author.textContent = '';
     sourceLink.removeAttribute('href');
     sourceLink.textContent = '';
@@ -73,7 +92,7 @@
     const galleryClose = gallery.querySelector('.gallery-lightbox-close');
     galleryImage.src = detailImage.src;
     galleryImage.alt = detailImage.alt;
-    galleryCaption.textContent = `${title.textContent} — marked page`;
+    galleryCaption.textContent = `${title.textContent} — full page`;
     gallery.showModal();
     galleryClose.focus();
   });
