@@ -278,3 +278,27 @@
  .gallery-lightbox-nav { width:2.35rem; height:2.35rem; }
  .gallery-lightbox img { max-width:calc(100% - 3.5rem); }
 }
+
+/* Compact first screen: the user's own photograph carries the page title. */
+.personal-intro { padding:.7rem 0 0; background:var(--personal-paper); }
+.personal-intro-inner { width:min(1440px,96vw); }
+.personal-cover { height:clamp(400px,56vh,560px); margin:0; overflow:hidden; background:#26352c; }
+.personal-cover::after { position:absolute; inset:0; content:""; background:linear-gradient(90deg,rgba(14,23,20,.78) 0%,rgba(14,23,20,.54) 48%,rgba(14,23,20,.08) 100%),linear-gradient(0deg,rgba(14,23,20,.25),transparent 38%); }
+.personal-cover img { display:block; width:100%; height:100%; object-fit:cover; object-position:50% 48%; filter:saturate(.82); }
+.personal-cover-copy { position:absolute; z-index:1; left:clamp(1.5rem,5vw,4.5rem); right:2rem; bottom:clamp(3.2rem,8vh,5.5rem); max-width:1000px; }
+.personal-cover-copy .personal-eyebrow { margin:0 0 .7rem; color:#edc47e; }
+.personal-intro h1 { max-width:none; margin:0; color:#fff; font-size:clamp(2.8rem,5vw,4.55rem); letter-spacing:-.055em; line-height:1.08; white-space:nowrap; }
+.personal-deck { max-width:650px; margin:.8rem 0 0; color:rgba(255,255,255,.9); font-size:clamp(1rem,1.5vw,1.2rem); line-height:1.62; }
+.personal-cover figcaption { position:absolute; z-index:1; right:1.2rem; bottom:.7rem; padding:.2rem .4rem; color:rgba(255,255,255,.76); font-size:.66rem; text-shadow:0 1px 5px rgba(0,0,0,.6); }
+.personal-index { gap:.45rem 1.4rem; padding:.65rem 0 .75rem; border-top:0; }
+.personal-section { padding:clamp(2.6rem,4vw,4rem) 0; }
+@media(max-width:760px) {
+ .personal-intro { padding:.5rem 0 0; }
+ .personal-intro-inner { width:94vw; }
+ .personal-cover { height:clamp(360px,57vh,500px); }
+ .personal-cover::after { background:linear-gradient(90deg,rgba(14,23,20,.74),rgba(14,23,20,.22)),linear-gradient(0deg,rgba(14,23,20,.25),transparent 45%); }
+ .personal-cover-copy { left:1.2rem; right:1.2rem; bottom:3.2rem; }
+ .personal-intro h1 { max-width:100%; font-size:clamp(2.35rem,8vw,3.5rem); white-space:normal; }
+ .personal-deck { font-size:1rem; }
+ .personal-index { gap:.4rem 1rem; padding:.65rem 0 .75rem; }
+}

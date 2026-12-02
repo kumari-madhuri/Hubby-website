@@ -75,3 +75,9 @@ No publication facts changed in this pass. No new commit, push, or deployment wa
 - Added previous/next buttons, arrow-key navigation and image counts to the shared image viewer for AI artwork, personal photographs and library pages. No family camera images were added.
 - Consolidated the outdoor copy into one short paragraph beneath a single heading.
 - Current local preview: `http://127.0.0.1:8878/interest.html`. Changed `dist/interest.html`, `dist/personal-gallery.js` and `dist/personal-page.css`. Work remains local and uncommitted; do not push or deploy without explicit publication authorization. Review the marked transcription uncertainties before any publication.
+
+### 2 December 2026: Personal page opening layout
+
+- Reworked the first screen around the existing personal bridge photograph, with the title and existing introduction over the image. “Beyond the Equations” stays on one line at 1440×900; the page index follows the image, and the global navigation remains unchanged.
+- Tightened section spacing and named the literature feature “A Reader’s Desk.” Kept the existing sections and avoided adding a “Life” section, per the owner's privacy boundary.
+- Reviewed desktop (1440×900) and narrow (390px / 500px) Chrome renders. Current local preview is `http://127.0.0.1:8878/interest.html`; changes remain local and unpublished.
