@@ -57,5 +57,6 @@ No publication facts changed in this pass. No new commit, push, or deployment wa
 - Removed the invented YouTube search links from Music. The only YouTube links left on Personal are direct song links already present in the supplied/current page material.
 - Replaced the tall notebook scan with three compact page previews: Mahadevi Verma’s “Gillu” page, Goethe’s “Suleika Nameh” page and the marked page 72 of *Kāmāyanī*. Their crops remove the Mac edge; selecting a preview opens the larger page in an in-page lightbox (`dist/personal-gallery.js`).
 - Removed the previously selected four-line poem at the author's direction. The replacement poem still needs a confirmed transcription before it is typeset in Devanagari; do not restore the first selection.
-- Added the one family photo in `optional-private-review/optional-swiss-couple.jpg` to the Personal page after the author pointed out it was missing. The shortlist folder remains ignored by Git, so only the selected derivative under `dist/media/` is eligible for publication.
+- Removed the Swiss group photo and the temporary family note from the Personal page at the author's direction. Do not add a family section or family photographs unless the author asks for them again.
+- Removed the entire “Life beyond the desk” section and its navigation link at the author's direction. Keep this part of life off the site.
 - The author said additional media may arrive; recheck `personal-gallery-shortlist/` before closing the gallery task. Changes remain local and uncommitted. No push or deployment has been authorized.
