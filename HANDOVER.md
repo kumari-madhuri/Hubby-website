@@ -68,3 +68,10 @@ No publication facts changed in this pass. No new commit, push, or deployment wa
 - Added a 13-image AI-art gallery from supplied artwork, including the user’s imagined family scenes. Excluded the private career/astrology/mood collages. Two previously shortlisted works remain featured.
 - Restored longer personal reflections on poetry and music from the earlier page copy. Trimmed laptop edges from the new book spreads and re-encoded new derivatives without EXIF metadata; originals remain unchanged.
 - Local preview: `http://127.0.0.1:8877/interest.html`. These changes are local only. No commit, push, or deployment was made or authorized.
+
+### 2 December 2026: notebook reading and gallery controls
+
+- The library now shows one notebook preview (page 1); page 2 is only represented by selected transcriptions. The notebook detail has a “Read selected passages” dialog for entries 1, 3, 4 and 8, set in the existing Tiro Devanagari Hindi font. Ambiguous handwritten words are marked `[अस्पष्ट]` pending review against the source.
+- Added previous/next buttons, arrow-key navigation and image counts to the shared image viewer for AI artwork, personal photographs and library pages. No family camera images were added.
+- Consolidated the outdoor copy into one short paragraph beneath a single heading.
+- Current local preview: `http://127.0.0.1:8878/interest.html`. Changed `dist/interest.html`, `dist/personal-gallery.js` and `dist/personal-page.css`. Work remains local and uncommitted; do not push or deploy without explicit publication authorization. Review the marked transcription uncertainties before any publication.
