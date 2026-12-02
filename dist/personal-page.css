@@ -44,11 +44,20 @@
 .personal-link-list a { display:grid; grid-template-columns:70px 1fr 18px; gap:1rem; align-items:center; padding:.9rem 0; border-bottom:1px solid var(--personal-line); text-decoration:none!important; color:var(--personal-ink)!important; font-size:.88rem; }
 .personal-link-list a span { color:var(--personal-accent); font-size:.67rem; text-transform:uppercase; letter-spacing:.12em; }
 .personal-link-list a b { font-weight:400; }
-.reading-shelf { margin-top:5rem; padding-top:2.5rem; border-top:1px solid var(--personal-line); }
+.personal-poem { display:grid; grid-template-columns:minmax(150px,.55fr) minmax(0,1.45fr); gap:1.5rem 2rem; align-items:center; margin:3.5rem 0 1rem; padding:clamp(1.5rem,4vw,3rem); background:#e8ebe2; border-left:2px solid var(--personal-accent); }
+.personal-poem-heading .personal-eyebrow { margin-bottom:.45rem; }
+.personal-poem-heading h3 { font-family:var(--font-display); font-size:1.35rem; font-weight:400; margin:0; }
+.personal-page .personal-poem-text { margin:0; color:#34443a; text-align:center; }
+.personal-page .personal-poem-text p { font-family:"Tiro Devanagari Hindi", "Noto Serif Devanagari", serif; font-size:clamp(1.3rem,2.8vw,1.9rem); line-height:2; margin:0; }
+.reading-shelf { margin-top:5rem; padding:clamp(1.5rem,4vw,2.8rem); background:linear-gradient(140deg,#f5f0e5 0%,#e6eadf 100%); border:1px solid var(--personal-line); border-top:2px solid var(--personal-accent); box-shadow:0 20px 50px rgba(31,44,34,.07); }
+.reading-shelf-banner { margin:1.7rem 0 2rem; }
+.reading-shelf-banner img { display:block; width:100%; height:clamp(240px,36vw,430px); max-height:430px; object-fit:cover; object-position:center; border-radius:2px; }
+.reading-shelf-banner figcaption { color:var(--personal-muted); font-size:.72rem; letter-spacing:.04em; padding-top:.65rem; }
 .reading-shelf-heading h3 { font-size:2rem; margin:0; }
-.book-notes-grid { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--personal-line); border-bottom:1px solid var(--personal-line); }
+.book-notes-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); border-top:1px solid var(--personal-line); border-bottom:1px solid var(--personal-line); }
 .book-note { padding:1.5rem 1.5rem 1.6rem 0; min-height:205px; }
 .book-note+.book-note { border-left:1px solid var(--personal-line); padding-left:1.5rem; }
+.book-note:nth-child(3) { border-left:0; border-top:1px solid var(--personal-line); padding-left:0; }
 .book-note-number { color:var(--personal-accent); font-size:.7rem; letter-spacing:.12em; }
 .book-note h4 { font-family:var(--font-display); font-size:1.2rem; margin:1.1rem 0 .7rem; }
 .book-note p { color:#5e695f; font-size:.85rem; line-height:1.8; }
@@ -106,8 +115,13 @@
 .art-note-mark { color:var(--personal-accent); font-size:1.5rem; }
 .art-curation-note p { color:#59645b; font-size:.83rem; line-height:1.8; margin-top:.6rem; }
 .art-curation-note strong { color:var(--personal-ink); font-family:var(--font-display); font-size:1rem; font-weight:400; }
-.art-collection-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; }
+.art-collection-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem; }
 .art-collection { min-width:0; background:rgba(248,247,240,.62); border:1px solid rgba(48,64,53,.12); }
+.art-work-card { margin:0; }
+.art-work-card img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; }
+.art-work-card .art-collection-copy { padding:1.25rem 1.4rem 1.5rem; }
+.art-work-card .art-collection-copy h3 { font-size:1.15rem; }
+.art-work-card .art-collection-copy p { font-size:.84rem; }
 .art-abstract { height:190px; position:relative; overflow:hidden; display:flex; align-items:center; justify-content:center; }
 .art-abstract span { position:absolute; display:block; }
 .art-abstract-geometry { background:radial-gradient(circle at 50% 50%,#d5c7a9 0 4%,transparent 4.5%),linear-gradient(135deg,#263c35,#829185 55%,#d0c5a8); }
@@ -128,6 +142,4 @@
 .art-collection-copy>span { color:var(--personal-accent); font-size:.62rem; text-transform:uppercase; letter-spacing:.13em; }
 .art-collection-copy h3 { font-family:var(--font-display); font-size:1rem; margin:.65rem 0 .55rem; }
 .art-collection-copy p { color:#657066; font-size:.76rem; line-height:1.75; }
-@media(max-width:900px) { .art-collection-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-@media(max-width:760px) { .art-intro-grid { grid-template-columns:1fr; } .art-collection-grid { grid-template-columns:1fr 1fr; } .art-abstract { height:150px; } }
-@media(max-width:430px) { .art-collection-grid { grid-template-columns:1fr; } .art-abstract { height:180px; } }
+@media(max-width:760px) { .art-intro-grid { grid-template-columns:1fr; } .art-collection-grid { grid-template-columns:1fr; } .personal-poem { grid-template-columns:1fr; } }
