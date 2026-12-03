@@ -359,16 +359,17 @@ const PUBLICATIONS = [
   },
   {
     id: "calibrated-helstrom-bloch",
-    date: "2026-06-11",
+    date: "2026-12-01",
     title: "Calibrated Helstrom geometry on the Bloch ball via Connes spectral distance",
     year: "2026",
     authors: "Kaushlendra Kumar",
-    venue: "arXiv:2606.13824 [quant-ph]",
-    status: "preprint",
+    venue: "J. Phys. A: Math. Theor. (2026), accepted manuscript online · arXiv:2606.13824 [quant-ph]",
+    status: "published online",
     tags: ["Quantum Information", "Spectral Distance", "Helstrom Geometry"],
     featured: true,
     shortSignificance: "Recovers qubit Helstrom trace-distance geometry from a finite scalar-qubit-scalar Connes spectral metric.",
     links: {
+      doi: "https://doi.org/10.1088/1751-8121/aec8d5",
       arxiv: "https://arxiv.org/abs/2606.13824",
     },
   },
@@ -1136,6 +1137,7 @@ function renderPublicationRow(pub) {
 function publicationStatusLabel(pub) {
   return {
     published: "Journal article",
+    "published online": "Published online",
     proceedings: "Published proceedings",
     "submitted proceedings": "Submitted proceedings",
     preprint: "Preprint",
