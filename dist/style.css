@@ -3548,7 +3548,9 @@ body:not(.home-page) {
 @media(max-width:1050px) {
  .research-page .research-status-row { grid-template-columns:repeat(2,minmax(0,1fr)); }
  .research-program-hero-compact .research-hero-grid { grid-template-columns:minmax(0,1fr) minmax(320px,.88fr); }
- .research-program-hero-compact .research-hero-visual { min-height:360px; }
+ .research-program-hero-compact .research-hero-grid > *,
+ .research-program-hero-compact .research-hero-copy { min-width:0; }
+ .research-program-hero-compact .research-hero-visual { min-height:0; min-width:0; width:100%; }
 }
 @media(max-width:760px) {
  .research-page .research-status-row { grid-template-columns:1fr; }
@@ -3556,6 +3558,21 @@ body:not(.home-page) {
  .research-program-hero-compact { padding:.8rem 0; }
  .research-program-hero-compact .research-hero-grid { grid-template-columns:1fr; }
  .research-program-hero-compact .research-hero-copy h1 { max-width:22ch; font-size:2rem; }
- .research-program-hero-compact .research-hero-visual { min-height:300px; }
+ .research-program-hero-compact .research-hero-visual { aspect-ratio:2 / 1; min-height:0; min-width:0; width:100%; }
  .research-mechanism-row .hero-mechanism-flow { grid-template-columns:1fr; }
+}
+
+/* Keep the earlier AI artwork visible as artwork, separate from the proceedings figure. */
+.research-map-intro { align-items:center; display:grid; gap:2rem; grid-template-columns:minmax(0,1fr) 190px; margin:0 auto .8rem; max-width:1050px; }
+.research-map-intro .section-title { margin:0; padding:.35rem 0; text-align:left; }
+.research-map-intro .section-title > p:last-child { margin:.5rem 0 0; text-align:left; }
+.research-map-intro .section-title .underline { margin-left:0; }
+.research-map-artwork { margin:0; }
+.research-map-artwork a { border-radius:10px; display:block; overflow:hidden; }
+.research-map-artwork img { aspect-ratio:1; border-radius:10px; display:block; object-fit:cover; width:100%; }
+.research-map-artwork figcaption { color:var(--atlas-muted); font-size:.7rem; padding:.35rem .1rem 0; }
+@media(max-width:760px) {
+ .research-map-intro { gap:.9rem; grid-template-columns:minmax(0,1fr) 104px; }
+ .research-map-intro .section-title h2 { font-size:1.65rem; }
+ .research-map-artwork figcaption { font-size:.62rem; }
 }

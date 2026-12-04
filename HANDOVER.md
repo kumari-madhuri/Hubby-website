@@ -89,3 +89,7 @@ No publication facts changed in this pass. No new commit, push, or deployment wa
 - Featured this paper at the top of the Research page highlights and tightened its opening heading and summary. The hero uses the proceedings’ Bloch-ball/two-scalar figure (`media/helstrom-scalar-bloch.png`) in its full 2:1 aspect ratio; the three highlight cards stack responsively.
 - Removed the generic Literature heading note, the encryption comparison, and the explainer sentences above the book and AI galleries. Revised the opening and walking copy to mention Hindi poetry, Hindustani classical music, Vipassana when possible, strolling in nature, and cycling.
 - Local preview runs at `http://127.0.0.1:8878/interest.html` and `http://127.0.0.1:8878/work.html`. Changes are local only. No commit, push, or deployment authorization is recorded. Confirm final J. Phys. A volume/article citation with the author when available.
+
+### 4 December 2026: Research artwork
+
+- Kept the proceedings' Bloch-ball/two-scalar diagram in the Research hero. Restored `HiggsMechanics.png` as a small, explicitly labelled AI-art thumbnail beside the Research map heading; clicking it opens the full-size image. Reviewed 1440px desktop and 390px phone layouts; removed a mobile overflow caused by the hero image's minimum height. Cache key: `20261204a`. Local only; no deployment authorization recorded.
